@@ -1,0 +1,18 @@
+# virtual envs
+.venv/
+venv/
+env/
+
+# python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS/editor 
+.DS_Store
+Thumbs.db
+.vscode/
+
+# data & artifacts 
+*.csv
+nltk_data/
